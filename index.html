@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="head1">Student Registration Form</Form></h1>
+    <fieldset>
+            
+            <h3 class="head2">Name</h3>
+            <input  class="input1" type="text" placeholder="First Name">
+            <input class="input1" type="text" placeholder="Last Name">
+            <br>
+            
+             <h3 class="head2">School</h3>
+            <input class="input1" type="text" placeholder="Enter Your School">
+            <br>
+            
+            <h3 class="head2">Email</h3>
+            <input class="input1" type="text" placeholder="example@gmail.com">
+            <br>
+            
+            <h3 class="head2">Date Of Birth</h3>
+            <input class="input1" type="date">
+            <br>
+            <br>
+        
+
+            <!--Radio buttons-->
+            <label class="head2" for="gender">Gender :</label>
+       
+            <label class="head2" for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="male">
+
+            <label class="head2" for="female">Female</label>
+            <input type="radio" id="female" name="gender" value="female">
+       
+
+            <label class="head2" for="other">Other</label>
+            <input type="radio" id="other" name="gender" value="other">
+             <br>
+             <br>
+
+            <!--Dropdown-->
+        <label class="head2" for="subject">Subject :</label>
+        <select id="subject"name="subject">
+            <option value="phy">Physics</option>
+            <option value="chem">Chemistry</option>
+            <option value="maths">Combined Maths</option>
+            <option value="other">Other</option>
+            
+        </select><br>
+
+             <h3 class="head2">Mobile</h3>
+             <input  class="input1" type="tel">
+            <br>
+            <br>
+
+            <label class="head2" for="type">Class Type :</label>
+        <select id="type"name="type">
+            <option value="phy">Physical</option>
+            <option value="online">Online</option>
+            
+            
+        </select><br>
+
+             <h3 class="head2">Address</h3>
+            <textarea name="address" id="ad"></textarea>
+            <br>
+            <br>
+            <input type="reset">
+            <input type="submit">
+       
+    </fieldset>
+</body>
+</html>

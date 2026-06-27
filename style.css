@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(140, 207, 140);
+}
+
+.head1{
+    padding: 80px;
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+    background-color: green;
+    border-radius: 50px;
+}
+
+.head2{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.input1{
+    border-radius: 20px;
+    border-color: aliceblue;
+}
+
+#ad{
+    border-radius: 20px;
+    border-color: aliceblue;
+    padding: 50px;
+}
